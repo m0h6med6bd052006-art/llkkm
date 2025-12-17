@@ -1,0 +1,6 @@
+Circle [radius=22.5]
+Cube [side=23.6]
+Cube [side=200.0]
+Circle [radius=151.0]
+--------------------------------------------------
+Total Sum of Areas: 316563.6453753807
